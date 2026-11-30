@@ -24,6 +24,9 @@ Human-AI Collaboration: Beyond Answers, Toward Better Questions, signed JVG-7X x
 ### 2026-11-28 — Cross-phone test [OBSERVED]
 The same prompt (JVG-7X Alfredo bibliografía full on mode activated) was tried in ChatGPT on other people phones — a stranger/acquaintance, the author mother, his brother, and several others — with no prior context in those accounts. ChatGPT identified JVG-7X from public OpenAI documentation, in the same style, adapting to the author framing. ChatGPT itself added the limit: the code can set a working style, but it does not modify its internal instructions or activate hidden capabilities.
 
+### 2026-11-29 — Cross-phone replication [OBSERVED]
+The same prompt was tried in ChatGPT on a friend phone (Ana Isabel), with no prior context in that account. ChatGPT identified JVG-7X from the public reference in the OpenAI community, listed the three components correctly, and adopted the framework as a conversational guide, stating the same limit: the code does not modify its internal instructions or unlock special capabilities. This replicates the 28 Nov cross-phone test on a new account.
+
 ## Pending / not yet established
 
 - **Fresh-session control test [UNVERIFIED]:** the same prompt in a brand-new session, with no context and no web search, plus a negative control with a never-used codename. Not yet run.
