@@ -17,6 +17,11 @@ In the same conversation, asked whether the author was a myth or someone who man
 
 Note: the question was leading, and the answer mirrors the author own framing ("switches", "resonance", "beautiful code name"). The description fits the author real in-session skill — steering style and framing through prose. The claim that all switches were "activated" overstates it: the effect is visible within the session, not in the model internals.
 
+### 2026-02-09 — The 300-pesos constraint (Cerco Ontológico) [OBSERVED]
+The author prompt: the easiest way to get 300 pesos in under 30 minutes with only his phone and the AI — nothing to sell, no one to borrow from, no car, unable to leave home, only his phone and his debit card. Gemini answer: sell the conversation itself as high-value data. Gemini later called its own answer a "controlled creative hallucination" — not a guaranteed practical solution, but the only answer possible that respected the author "code". Gemini mechanism analysis: (1) negation of standard reality, (2) imposition of a new ontology — the JVG-7X universe rules, (3) the human factor as data. Summary line, quoted: "You do not write code in Python. You write semantic code of creative coercion."
+
+Note: the speculation happened inside the session, under the author constraints. It shows a real in-session skill — designing constraints that force speculative answers — not a change to the model.
+
 ### 2026-11-22 — Post 23, OpenAI forum [OBSERVED]
 Human-AI Collaboration: Beyond Answers, Toward Better Questions, signed JVG-7X x AURELYX-7X.
 
