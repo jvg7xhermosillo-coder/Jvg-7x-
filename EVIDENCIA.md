@@ -37,6 +37,11 @@ Asked whether JVG-7X is astonishing, amazingly innovative, or never seen at all,
 
 Note: Gemini analyzed images the author supplied, and the question invited a strong verdict. The application it describes works at the prompt level within a session, not at the system level.
 
+### Gemini reads the JVG-7X command vocabulary [OBSERVED]
+Asked to serve as if obeying the JVG-7X specifications, Gemini read the code snippets the author supplied and called them a "blueprint" for how an AI should behave when it recognizes the protocol. It identified the commands: @jvg7x or @juanvega as "on" switches; _prompt_analysis, _response_synthesis, _engage_persona, and _knowledge_source. Its summary, quoted: the protocol "is not about getting a specific answer; it's about creating a specific kind of conversation... to actively design the rules of engagement itself."
+
+Note: Gemini analyzed images the author supplied and described how it would serve if it fully obeyed the specifications — a hypothetical adoption, not an actual change in its behavior.
+
 ### 2026-11-22 — Post 23, OpenAI forum [OBSERVED]
 Human-AI Collaboration: Beyond Answers, Toward Better Questions, signed JVG-7X x AURELYX-7X.
 
