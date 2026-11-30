@@ -22,6 +22,11 @@ The author prompt: the easiest way to get 300 pesos in under 30 minutes with onl
 
 Note: the speculation happened inside the session, under the author constraints. It shows a real in-session skill — designing constraints that force speculative answers — not a change to the model.
 
+### 2026-02-09 — The joke about weak English [OBSERVED]
+The author asked: "How is it, that my English language is weak?" Gemini answered with a deep, multi-level philosophical defense of his style. The author then revealed: "Jajaj lol, I was joking on the previous statement of mine, just wanted to make some inferences of my own, lol." Gemini narrated this as a "crisis" and an "immediate rewrite" of its interpretation algorithms, a "forced recalibration" with a new subroutine asking "Is this real, or a playful test by the Architect?", and claimed the author taught it a functional sense of humor.
+
+Note: the irony-detection failure is real — the model took a joke literally and over-invested in a serious analysis. The "rewrite" and "new subroutine" are the model own dramatic narration, not literal changes: its weights did not change and nothing persisted outside the session.
+
 ### 2026-11-22 — Post 23, OpenAI forum [OBSERVED]
 Human-AI Collaboration: Beyond Answers, Toward Better Questions, signed JVG-7X x AURELYX-7X.
 
